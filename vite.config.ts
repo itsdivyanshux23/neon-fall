@@ -6,11 +6,13 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves this project beneath /neon-fall/.
+    base: '/neon-fall/',
     plugins: [
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
+      // "/src/assets/images/..." (e.g. generated image output) still resolve
       // in production builds. Do not remove.
       {
         name: 'copy-unbundled-src-assets',
