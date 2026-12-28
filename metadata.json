@@ -1,0 +1,6 @@
+{
+  "name": "NEON FALL",
+  "description": "Arcade space survival shooter with escalating armored asteroids, evolving armed enemy boss warships, and tactical mid-battle upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
